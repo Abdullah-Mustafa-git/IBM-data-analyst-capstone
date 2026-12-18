@@ -71,7 +71,7 @@ It is aimed at tech recruiters, engineering leaders, and anyone planning their u
 | 📍 **Job hubs** | Washington DC and Detroit have the most job postings in the collected data |
 | 💰 **Salary premium** | Swift (about $130k) and Python (about $114k) show the highest average salaries |
 
-> *"Modern software engineering is converging around TypeScript, Python, PostgreSQL, and cloud-native architectures."*
+> *Modern software engineering is converging around TypeScript, Python, PostgreSQL, and cloud-native architectures.*
 
 ### What it means
 
@@ -87,21 +87,21 @@ It is aimed at tech recruiters, engineering leaders, and anyone planning their u
 An interactive report with three tabs. **[Open it live →](https://datastudio.google.com/reporting/5dd14476-8607-4c01-9c05-dbb2dd55c58c)**
 
 ### 1 · Current technology usage
-![Current Technology Usage](dashboards/current_technology_trends.png)
+![Current Technology Usage](dashboards/Current%20Technology%20Trends.png)
 
 ### 2 · Future technology trends
-![Future Technology Trends](dashboards/future_technology_trends.png)
+![Future Technology Trends](dashboards/Future%20Technology%20Trends.png)
 
 ### 3 · Demographics
-![Demographics](dashboards/demographics.png)
+![Demographics](dashboards/Demographics.png)
 
 ---
 
 ## 📈 Job market charts (APIs and web scraping)
 
 <p align="center">
-  <img src="visuals/job_postings_by_location.png" width="48%" alt="Job postings by location" />
-  <img src="visuals/avg_salary_by_language.png" width="48%" alt="Average annual salary by programming language" />
+  <img src="visuals/Job%20postings%20by%20locations.png" width="48%" alt="Job postings by location" />
+  <img src="visuals/Avg%20annual%20salary%20by%20programming%20language.png" width="48%" alt="Average annual salary by programming language" />
 </p>
 
 ---
@@ -122,7 +122,7 @@ IBM-data-analyst-capstone/
 
 - **Survey:** Stack Overflow Developer Survey 2024 (subset of about 18,800 rows). Data belongs to Stack Overflow; see their [survey page](https://survey.stackoverflow.co/) for the full dataset and license terms.
 - **Job postings:** collected by me through APIs and web scraping (see the `scripts/` folder).
-  > *"APIs and web scraping labs are provided through the IBM Data Analysis course"*
+  > *APIs and web scraping labs are provided through the IBM Data Analysis course.*
 
 
 <div align="center">
